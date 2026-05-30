@@ -1,0 +1,77 @@
+function App() {
+  return (
+    <div style={{
+      background: "#111",
+      minHeight: "100vh",
+      color: "white",
+      padding: "30px",
+      fontFamily: "Arial"
+    }}>function App() {
+  return (
+    <div style={{
+      background: "#111",
+      minHeight: "100vh",
+      color: "white",
+      padding: "30px",
+      fontFamily: "Arial"
+    }}>
+      
+      <h1>🔥 MAHALLE LİGİ MATCHCENTER</h1>
+
+      <div style={{
+        background: "#222",
+        padding: "20px",
+        borderRadius: "15px",
+        marginTop: "20px"
+      }}>
+        
+        <h2>Ertuğrul Mah FK vs KuzeyYordu FK</h2>
+
+        <h1>2 - 1</h1>
+
+        <p>90+4' Maç Sonu</p>
+
+        <hr />
+
+        <p>12' ⚽ Emir K.</p>
+        <p>38' ⚽ Baran T.</p>
+        <p>77' 🟥 Kırmızı Kart</p>
+        <p>90+4' ⚽ Ahmet Y.</p>
+
+      </div>
+
+    </div>
+  )
+}
+
+export default App
+      
+      <h1>🔥 MAHALLE LİGİ MATCHCENTER</h1>
+
+      <div style={{
+        background: "#222",
+        padding: "20px",
+        borderRadius: "15px",
+        marginTop: "20px"
+      }}>
+        
+        <h2>Ertuğrul Mah FK vs KuzeyYordu FK</h2>
+
+        <h1>2 - 1</h1>
+
+        <p>90+4' Maç Sonu</p>
+
+        <hr />
+
+        <p>12' ⚽ Emir K.</p>
+        <p>38' ⚽ Baran T.</p>
+        <p>77' 🟥 Kırmızı Kart</p>
+        <p>90+4' ⚽ Ahmet Y.</p>
+
+      </div>
+
+    </div>
+  )
+}
+
+export default App
